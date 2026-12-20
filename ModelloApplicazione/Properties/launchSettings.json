@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ModelloApplicazione (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ModelloApplicazione (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
